@@ -1,0 +1,289 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10091b;
+    color: white;
+}
+
+header {
+    background: #170d25;
+    padding: 20px 7%;
+    border-bottom: 1px solid #9d35ff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo span, footer span {
+    color: #ff32bb;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff32bb;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+    linear-gradient(90deg, rgba(12,5,25,0.95), rgba(12,5,25,0.35)),
+    url('https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1600')
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #ff32bb;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 60px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span, section h2 span {
+    color: #ff32bb;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.btn, .music-btn {
+    display: inline-block;
+    background: #ff32bb;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover, .music-btn:hover {
+    background: #9d35ff;
+    box-shadow: 0 0 20px #ff32bb;
+    transform: translateY(-3px);
+}
+
+.music-btn {
+    margin-left: 10px;
+    background: #7626c9;
+}
+
+/* Common Sections */
+
+section:not(.hero) {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* About */
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #d7c8e5;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.feature {
+    background: #211332;
+    border: 1px solid #9d35ff;
+    padding: 20px 30px;
+    border-radius: 12px;
+}
+
+/* Menu */
+
+.menu {
+    background: #190e29;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background: #28163b;
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    border-color: #ff32bb;
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #9d35ff55;
+}
+
+.food-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    color: #c5b4d4;
+    font-size: 14px;
+}
+
+.menu-card h4 {
+    color: #ff32bb;
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+/* Events */
+
+.event-box {
+    background: linear-gradient(120deg, #41145f, #8b176e);
+    margin: 20px auto;
+    padding: 30px;
+    max-width: 650px;
+    border-radius: 15px;
+    line-height: 2;
+}
+
+/* Booking */
+
+.booking {
+    background: #190e29;
+}
+
+.booking form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking input {
+    padding: 15px;
+    background: #28163b;
+    border: 1px solid #9d35ff;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+}
+
+.booking input::placeholder {
+    color: #c5b4d4;
+}
+
+.booking input:focus {
+    border-color: #ff32bb;
+}
+
+.booking input[type="date"] {
+    color-scheme: dark;
+}
+
+#message {
+    color: #ff65cf;
+    margin-top: 20px;
+}
+
+/* Footer */
+
+footer {
+    background: #0b0612;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+    color: #c5b4d4;
+}
+
+/* Responsive Design */
+
+@media(max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .music-btn {
+        margin: 15px 0 0;
+    }
+}

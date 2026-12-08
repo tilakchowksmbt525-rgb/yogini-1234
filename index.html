@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beat & Brew | Dancing Cafe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">BEAT<span>&</span>BREW 🎧</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#booking">Booking</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">EAT • DANCE • REPEAT</p>
+            <h1>WHERE MUSIC<br>MEETS <span>MAGIC</span></h1>
+            <p>
+                Enjoy delicious food, amazing music and
+                unforgettable dance nights.
+            </p>
+
+            <a href="#booking" class="btn">BOOK YOUR TABLE</a>
+            <button id="musicBtn" class="music-btn">▶ Play Music</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>ABOUT <span>US</span></h2>
+        <p>
+            Welcome to Beat & Brew, the ultimate dancing theme cafe!
+            Enjoy tasty food, refreshing drinks, DJ nights and
+            an energetic dance floor with your friends.
+        </p>
+
+        <div class="features">
+            <div class="feature">🎧 Live DJ Nights</div>
+            <div class="feature">💃 Dance Floor</div>
+            <div class="feature">🍕 Delicious Food</div>
+            <div class="feature">✨ Neon Ambience</div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>OUR <span>MENU</span></h2>
+
+        <div class="menu-container">
+            <div class="menu-card">
+                <div class="food-icon">🍕</div>
+                <h3>Cheese Pizza</h3>
+                <p>Loaded with delicious cheese.</p>
+                <h4>₹249</h4>
+            </div>
+
+            <div class="menu-card">
+                <div class="food-icon">🍔</div>
+                <h3>Classic Burger</h3>
+                <p>Fresh and crispy burger.</p>
+                <h4>₹149</h4>
+            </div>
+
+            <div class="menu-card">
+                <div class="food-icon">🍟</div>
+                <h3>French Fries</h3>
+                <p>Golden crispy potato fries.</p>
+                <h4>₹99</h4>
+            </div>
+
+            <div class="menu-card">
+                <div class="food-icon">🥤</div>
+                <h3>Cold Coffee</h3>
+                <p>Chilled and creamy coffee.</p>
+                <h4>₹129</h4>
+            </div>
+
+            <div class="menu-card">
+                <div class="food-icon">🍹</div>
+                <h3>Mocktail</h3>
+                <p>Refreshing fruity drink.</p>
+                <h4>₹159</h4>
+            </div>
+
+            <div class="menu-card">
+                <div class="food-icon">🍰</div>
+                <h3>Chocolate Cake</h3>
+                <p>Sweet chocolate delight.</p>
+                <h4>₹179</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events" id="events">
+        <h2>UPCOMING <span>EVENTS</span></h2>
+
+        <div class="event-box">
+            <h3>🎧 DJ NIGHT</h3>
+            <p>Enjoy unlimited beats and non-stop music!</p>
+            <p>Every Saturday | 7 PM onwards</p>
+        </div>
+
+        <div class="event-box">
+            <h3>💃 BOLLYWOOD NIGHT</h3>
+            <p>Dance to your favourite Bollywood songs.</p>
+            <p>Every Friday | 6 PM onwards</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <h2>BOOK YOUR <span>TABLE</span></h2>
+
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+            <input type="date" id="date" required>
+            <input type="number" id="guests" placeholder="Number of Guests" min="1" required>
+
+            <button type="submit" class="btn">CONFIRM BOOKING</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>BEAT<span>&</span>BREW 🎧</h2>
+        <p>Eat • Dance • Enjoy</p>
+        <p>© 2026 Beat & Brew Cafe | All Rights Reserved</p>
+    </footer>
+
+    <audio id="cafeMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
